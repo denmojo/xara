@@ -1,5 +1,11 @@
 # Changelog
 
+## unreleased
+
+- moved to https://github.com/denmojo/xara after upstream was discontinued
+- `--drive-db` below -30 is refused
+- launchd label is now `io.github.denmojo.xara`; bootout an agent loaded under the old label before loading the new one
+
 ## 0.1.3
 
 - macOS / CoreAudio support thanks to NR5P's work in x0rro/xara#19

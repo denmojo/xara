@@ -2,6 +2,13 @@
 
 a VARA-compatible modem for linux, freebsd and macOS. tested against VARA HF 4.9.0 and FM 4.4.0.
 
+## origin
+
+x0rro wrote xara and discontinued it on 2026-11-08
+(https://github.com/x0rro/xara). this repo continues from x0rro's last
+release, 0.1.3, and keeps the full history and the signed release tags.
+changes made since then are listed in CHANGELOG.md.
+
 ## minimum config
 
 set your call sign, HF bandwidth or FM mode, audio, and (if using a radio)
@@ -28,7 +35,7 @@ install deps (debian/ubuntu):
 
 then install from here:
 
-    cargo install --locked --git https://github.com/x0rro/xara xara
+    cargo install --locked --git https://github.com/denmojo/xara xara
 
 alternatively for a local setup you can do:
 
@@ -48,7 +55,7 @@ container on x86_64:
     # TARGET=armv7-unknown-linux-gnueabihf
 
     apt-get update && apt-get install -y --no-install-recommends ca-certificates git
-    git clone -b vVERSION https://github.com/x0rro/xara && cd xara
+    git clone -b vVERSION https://github.com/denmojo/xara && cd xara
     scripts/release_deps.sh $TARGET
     . ~/.cargo/env
     scripts/release_bins.sh $TARGET
@@ -163,5 +170,6 @@ registered copy of VARA, then run with `xara --registered ...`.
 ## copyright
 
 copyright (c) 2026 x0rro
+copyright (c) 2026 Dennis M
 
 released under MIT license, see LICENSE

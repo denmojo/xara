@@ -2,7 +2,7 @@
 
 the standard build command is this:
 
-    cargo install --locked --git https://github.com/x0rro/xara xara
+    cargo install --locked --git https://github.com/denmojo/xara xara
 
 the rest of the doc covers platform-specific deps and setup quirks.
 
@@ -47,7 +47,7 @@ login name, then load it:
 
 to stop it (a plain kill gets it restarted):
 
-    launchctl bootout gui/$(id -u)/io.github.x0rro.xara
+    launchctl bootout gui/$(id -u)/io.github.denmojo.xara
 
 it will ask for microphone access on first launch and on every reinstall.
 

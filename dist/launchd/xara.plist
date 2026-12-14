@@ -9,7 +9,7 @@
 <plist version="1.0">
 <dict>
 	<key>Label</key>
-	<string>io.github.x0rro.xara</string>
+	<string>io.github.denmojo.xara</string>
 	<key>ProgramArguments</key>
 	<array>
 		<string>/Users/YOU/.cargo/bin/xara</string>
